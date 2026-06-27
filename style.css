@@ -1,0 +1,80 @@
+body{
+    background-color: whitesmoke;
+}
+
+
+h1{
+    text-align: center;
+    background-color: navy;
+    color:aliceblue;
+    border-radius: 10px;
+}
+
+.intro{
+    text-align: center;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: turquoise;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.nawong{
+    display: block;
+    margin: 0 auto;
+    width: 300px;
+}
+
+.pangutana{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+    font-weight: bold;
+}
+
+.yesbtn{
+    top: 500px;
+    left: 150px;
+    background-color: green;
+    border-color: black;
+    color: white;
+    border-style: solid;
+    font-weight: bold;
+    height: 40px;
+    width: 60px;
+    border-radius: 9px;
+    border-width: 1.5px;
+    cursor:pointer;
+    margin-bottom: 10px;
+}
+
+.nobtn{
+    top:500px;
+    left:300px;
+    background-color: red;
+    border-color: black;
+    border-style: solid;
+    font-weight: bold;
+    height: 40px;
+    width: 60px;
+    border-radius: 9px;
+    border-width: 1.5px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.about{
+     border: 1px solid black;
+    padding: 20px;
+    background-color: antiquewhite;
+}
+
+.me{
+    text-align: center;
+    background-color: bisque;
+    border-radius: 10px;
+}
+
+.yessir{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align:justify;
+}
